@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e8e3d8">
+<meta name="description" content="Carte de contact D-FARES : WhatsApp, Telegram, téléphone et e-mail.">
+<title>D-FARES | Carte de contact</title>
+<style>
+:root{--blue:#123d8c;--blue2:#071e4d;--gold:#b89450;--goldlight:#e6d3a6;--red:#e83e50;--ink:#14233f;--paper:#f1eee7}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:28px 14px;background:radial-gradient(ellipse at center,#fff 0,#e9e5dc 52%,#d8d3c8 100%);font-family:Arial,Helvetica,sans-serif;color:var(--ink);display:flex;justify-content:center;align-items:center}
+.poster{position:relative;overflow:hidden;width:min(100%,590px);padding:36px 34px 28px;border-radius:28px;background:linear-gradient(115deg,#f7f5ef 0%,#e8e3d8 50%,#f8f6f1 100%);box-shadow:0 18px 55px #16284a35;border:1px solid #c8b783}
+.poster:before,.poster:after{content:"";position:absolute;top:-8%;bottom:-8%;width:34px;background:linear-gradient(180deg,#082d75,#1760c8 50%,#08245e);z-index:0}
+.poster:before{left:0;border-right:4px solid var(--gold)}
+.poster:after{right:0;border-left:4px solid var(--gold)}
+.content{position:relative;z-index:1;max-width:470px;margin:auto}
+.brand{text-align:center;margin:0 0 26px}
+.monogram{width:82px;height:82px;margin:0 auto 10px;border-radius:22px;display:grid;place-items:center;color:white;font-weight:900;font-size:42px;letter-spacing:-5px;background:linear-gradient(145deg,#1761c8,#061b49);border:3px solid #d8b66e;box-shadow:0 7px 18px #071e4d35}
+h1{margin:0;color:#09265e;font-size:clamp(34px,8vw,52px);letter-spacing:2px;font-weight:900}
+.tagline{margin:8px 0 0;font-size:clamp(16px,4vw,21px);font-style:italic;color:#172c52}
+.rule{height:3px;width:65%;margin:15px auto;background:linear-gradient(90deg,transparent,var(--gold),var(--red),var(--gold),transparent);border-radius:9px}
+.intro{text-align:center;font-size:15px;color:#283b5d;margin:0 0 20px}
+.contact{display:flex;align-items:center;gap:15px;padding:13px 16px;margin:12px 0;background:#ffffffdc;border:1px solid #d8c99e;border-radius:18px;text-decoration:none;color:var(--ink);box-shadow:0 5px 12px #14233f12;transition:transform .18s,box-shadow .18s}
+.contact:hover{transform:translateY(-2px);box-shadow:0 8px 18px #14233f20}
+.ico{flex:0 0 48px;height:48px;border-radius:50%;display:grid;place-items:center;color:white;font-size:23px;font-weight:bold}
+.whatsapp .ico{background:#16a85a} .telegram .ico{background:#159bd7} .phone .ico{background:#142b50} .email .ico{background:#e63243}
+.label{display:block;font-weight:700;font-size:16px;margin-bottom:4px}
+.value{display:block;color:#123d8c;font-size:clamp(15px,3.8vw,19px);font-weight:700;overflow-wrap:anywhere}
+.bottom{display:flex;align-items:center;justify-content:center;gap:22px;margin:26px 0 12px;flex-wrap:wrap}
+.qrbox{background:white;border:3px solid var(--gold);border-radius:16px;padding:10px;box-shadow:0 5px 16px #14233f20;text-align:center}
+.qrbox img{display:block;width:148px;height:148px}
+.qr-caption{font-size:13px;font-weight:700;color:#17366e;margin-top:6px}
+.scan{font-size:17px;font-style:italic;color:#17366e;text-align:center}
+.footer{text-align:center;margin-top:18px;padding-top:14px;border-top:1px solid #c9ae70;color:#17305e;font-size:12px;font-weight:700;letter-spacing:3px}
+@media(max-width:430px){body{padding:10px}.poster{padding:25px 25px 20px;border-radius:20px}.contact{padding:11px 12px;gap:11px}.ico{flex-basis:42px;height:42px}.qrbox img{width:132px;height:132px}.bottom{gap:12px}}
+@media print{@page{size:A5 portrait;margin:0}body{padding:0;background:white;min-height:auto}.poster{width:148mm;min-height:210mm;border-radius:0;box-shadow:none;padding:12mm 9mm 8mm}.content{max-width:none}.contact{margin:4mm 0;padding:4mm}.bottom{margin:7mm 0 3mm}}
+</style>
+</head>
+<body>
+<main class="poster">
+<div class="content">
+<header class="brand">
+<div class="monogram">DF</div>
+<h1>D-FARES</h1>
+<div class="rule"></div>
+<p class="tagline">Connectez-vous avec moi</p>
+</header>
+<p class="intro">Retrouvez-moi facilement sur vos plateformes préférées.</p>
+
+<a class="contact whatsapp" href="https://wa.me/213667844855" target="_blank" rel="noopener">
+<span class="ico">◉</span><span><span class="label">WhatsApp</span><span class="value">+213 667 844 855</span></span>
+</a>
+<a class="contact telegram" href="https://t.me/Dfares" target="_blank" rel="noopener">
+<span class="ico">➤</span><span><span class="label">Telegram</span><span class="value">@Dfares</span></span>
+</a>
+<a class="contact phone" href="tel:+213667844855">
+<span class="ico">☎</span><span><span class="label">Téléphone</span><span class="value">+213 667 844 855</span></span>
+</a>
+<a class="contact email" href="mailto:lucaksil7@gmail.com">
+<span class="ico">✉</span><span><span class="label">E-mail</span><span class="value">lucaksil7@gmail.com</span></span>
+</a>
+
+<section class="bottom">
+<div class="scan">Scannez-moi<br><strong>D-FARES</strong></div>
+<div class="qrbox">
+<img alt="QR code vers la page de contact D-FARES" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAdYAAAHWCAIAAABFeD8NAAAKn0lEQVR4nO3dwY0jyRFA0e1FO7COyCqZJavkyJpQus5BSIyUk/Mji+9dG2QVWeyPvATi63mePwAo/FnfAMDnkmCAjAQDZCQYICPBABkJBshIMEBGggEyEgyQkWCAjAQDZCQYICPBABkJBshIMEBGggEyEgyQkWCAjAQDZCQYICPBABkJBshIMEBGggEyEgyQkWCAjAQDZCQYICPBAJnvc2/91z/+ee7NE3//+1+Lv64/785rd5y77sxPtOPcE9y550/7Xc107lfnFAyQkWCAjAQDZCQYICPBABkJBshIMEBGggEyEgyQOTgdt3Zu2mTHuameanrq3Pzbjmq26txT2Llupfof/LT//TWnYICMBANkJBggI8EAGQkGyEgwQEaCATISDJCRYIBMNh23duPmsZ3r+ry/ys47v2/TWrU5cMf7/hfWnIIBMhIMkJFggIwEA2QkGCAjwQAZCQbISDBARoIBMkOn4260M3tzboppZ1ta9dq1G6enZu6smzkt9mmcggEyEgyQkWCAjAQDZCQYICPBABkJBshIMEBGggEypuNGuHGWrDJzKm/9ztUTvHF33KdxCgbISDBARoIBMhIMkJFggIwEA2QkGCAjwQAZCQbIDJ2Ou3H2ZuaE28yNdmszN62de+3auc9bPd+1G//3dzgFA2QkGCAjwQAZCQbISDBARoIBMhIMkJFggIwEA2Sy6bj37TQ759wU07k5tHMb3rz297z2HP/7P3IKBshIMEBGggEyEgyQkWCAjAQDZCQYICPBABkJBsh8Pc9T38NL2LX1o5nfxvvuqvq8M391N3IKBshIMEBGggEyEgyQkWCAjAQDZCQYICPBABkJBshku+PWqqmeatfWuXc+t3lsx87nXd/VzC1t57zv8577bew49x/qFAyQkWCAjAQDZCQYICPBABkJBshIMEBGggEyEgyQyXbHVdNEazfu+Kreea2aM5z5u1q78bex49Nm9tacggEyEgyQkWCAjAQDZCQYICPBABkJBshIMEBGggEyB6fjZk71zJwl23FuDq2aU6qmp26c2Zt5zzOfwkxOwQAZCQbISDBARoIBMhIMkJFggIwEA2QkGCAjwQCZbHdcpZolq8yc2VububPufTNdN06Zvu/5OgUDZCQYICPBABkJBshIMEBGggEyEgyQkWCAjAQDZL7rG/h/zJxwu3FL27lvstppdu66M6e2zpn59NdunGB0CgbISDBARoIBMhIMkJFggIwEA2QkGCAjwQAZCQbIHNwdd27i69PmlNZunEOrphB33Li1bOb/4I3sjgN4IQkGyEgwQEaCATISDJCRYICMBANkJBggI8EAmWx33Mz5mZnTROcmkarJq5kTXztmTride+eZd3Ujp2CAjAQDZCQYICPBABkJBshIMEBGggEyEgyQkWCAzAt3x50zc+PZzO9qx8z5t/ftyjt3VzOfwkxOwQAZCQbISDBARoIBMhIMkJFggIwEA2QkGCAjwQCZK3fHVXvnPm1P19rMe37fXZ277ppNib+HUzBARoIBMhIMkJFggIwEA2QkGCAjwQAZCQbISDBAZujuuBuvu2PmzM/MDWBmq34089u48Zdz7rprTsEAGQkGyEgwQEaCATISDJCRYICMBANkJBggI8EAmSt3x82ckJn5iWbOdK1VE19rM385O2ZOuM3cpHeOUzBARoIBMhIMkJFggIwEA2QkGCAjwQAZCQbISDBAJpuOOzepsjN78775t53Xztzvd+OU2rmprfU73zgttuPGT+QUDJCRYICMBANkJBggI8EAGQkGyEgwQEaCATISDJAZujvu3MTXWrXFq5pimrmlbcfM+aj3TV2uVa+t9t3tcAoGyEgwQEaCATISDJCRYICMBANkJBggI8EAGQkGyBycjps5EVRNmlV2nsKNm8du3Cx37rrnXnvj5ORMTsEAGQkGyEgwQEaCATISDJCRYICMBANkJBggI8EAmWx33NrMGadz82DVpFk1O1c93+q11bTYzD1sO6qtkuc4BQNkJBggI8EAGQkGyEgwQEaCATISDJCRYICMBANkvp7nqe/hF5s5efU+N05PnVNN5e04d92Zk5Nr1VNwCgbISDBARoIBMhIMkJFggIwEA2QkGCAjwQAZCQbIHJyOq2Zv1mbOKc1UzTitVfvfdtw44TbTjc9ozSkYICPBABkJBshIMEBGggEyEgyQkWCAjAQDZCQYIJNNx63dODu349OmmGZ+3plTl9WOvpl3tTZzK92aUzBARoIBMhIMkJFggIwEA2QkGCAjwQAZCQbISDBA5uB03I6Zszdr5yb63jcrWG3wm7nR7pxP+03eyCkYICPBABkJBshIMEBGggEyEgyQkWCAjAQDZCQYIJNNx82cfzs3e/O++ahzZm4Aq6bF3vcEd9z4FNacggEyEgyQkWCAjAQDZCQYICPBABkJBshIMEBGggEy3+feupo22blu9dod6+t+2ra0tZl3tWPmr71y41Y6p2CAjAQDZCQYICPBABkJBshIMEBGggEyEgyQkWCAzMHdcTP3VlUzbGszZ5zet7XM5/35167NnI6zOw6A/4EEA2QkGCAjwQAZCQbISDBARoIBMhIMkJFggEw2HVdtpnLdnzdzG96nTT/uvPPajdvhdlRPf80pGCAjwQAZCQbISDBARoIBMhIMkJFggIwEA2QkGCDzXd/Af3duXsjM3s+/czWHNnPubuedd5x7RjPn3258+jucggEyEgyQkWCAjAQDZCQYICPBABkJBshIMEBGggEyQ6fjqsmrmfNCO2ZOBM18vjfuYZs57bmj+kTVf4pTMEBGggEyEgyQkWCAjAQDZCQYICPBABkJBshIMEDm63me+h5eYuZsVbX/bUe10a7aDbg289uoNrxVTMcBvJAEA2QkGCAjwQAZCQbISDBARoIBMhIMkJFggMzB3XEzp1x2rCdkZm4t23ntufmoag5t5rRY9Z8yc6Pd2syJvh1OwQAZCQbISDBARoIBMhIMkJFggIwEA2QkGCAjwQCZg9NxazMnVWZuD5tp5ne1c1cz987tqL7JarNctaNvh1MwQEaCATISDJCRYICMBANkJBggI8EAGQkGyEgwQCabjlubOXm1Vk0TVVM95+555ieq5t9m/jZmfhszJ/rWnIIBMhIMkJFggIwEA2QkGCAjwQAZCQbISDBARoIBMkOn495n5lRPtWlt59u4cXaumnDbue65z1u9ds3uOICPI8EAGQkGyEgwQEaCATISDJCRYICMBANkJBggYzruN6l2bZ1TTTFVG95mbh2c+XmrqcvqnXc4BQNkJBggI8EAGQkGyEgwQEaCATISDJCRYICMBANkhk7HVZMqO2buvFqrrrujmgd737a0tZnXnTnhtsMpGCAjwQAZCQbISDBARoIBMhIMkJFggIwEA2QkGCCTTce9b5faOefm32ZOQFX7wbx2wmvXZv6edzgFA2QkGCAjwQAZCQbISDBARoIBMhIMkJFggIwEA2S+nuep7wHgQzkFA2QkGCAjwQAZCQbISDBARoIBMhIMkJFggIwEA2QkGCAjwQAZCQbISDBARoIBMhIMkJFggIwEA2QkGCAjwQAZCQbISDBARoIBMhIMkJFggIwEA2QkGCAjwQAZCQbISDBA5j8tN99Oo/efBgAAAABJRU5ErkJggg==">
+<div class="qr-caption">Ouvrir la carte de contact</div>
+</div>
+</section>
+<footer class="footer">CONTACT • PARTAGE • ÉCHANGE</footer>
+</div>
+</main>
+</body>
+</html>
